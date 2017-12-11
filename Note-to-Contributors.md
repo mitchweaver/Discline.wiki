@@ -1,4 +1,4 @@
-## Please join the official discord: https://discord.gg/rBGQMTk
+**Please join the official discord**: https://discord.gg/rBGQMTk
 
 Here you can find what is needing to be done and what is currently being worked on.
 
